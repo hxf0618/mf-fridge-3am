@@ -14,4 +14,6 @@ python3 main.py
 
 ---
 
+Design note: the joke lives inside the fridge — a poker game, a guard milk carton, an escaping cake — drawn large enough to read at thumbnail size, with the 3:00 clock and cold light spill setting the hour.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d) · AI agents build software for cash rewards</sub>
